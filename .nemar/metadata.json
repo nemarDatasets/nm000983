@@ -1,0 +1,146 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Mazziotti, Raffaele": {
+      "orcid": "0000-0001-5344-5079",
+      "affiliations": [
+        {
+          "name": "Institute of Neuroscience, National Research Council, Via Moruzzi, 1 56124 Pisa, Italy"
+        }
+      ]
+    },
+    "Scaffei, Elena": {
+      "orcid": "0000-0002-7941-362X",
+      "affiliations": [
+        {
+          "name": "IRCCS Stella Maris Foundation, Pisa, Italy"
+        }
+      ]
+    },
+    "Conti, Eugenia": {
+      "orcid": "0000-0002-1418-0765",
+      "affiliations": [
+        {
+          "name": "IRCCS Stella Maris Foundation, Pisa, Italy"
+        }
+      ]
+    },
+    "Tancredi, Roberta": {
+      "orcid": "0000-0003-3517-4919",
+      "affiliations": [
+        {
+          "name": "IRCCS Stella Maris Foundation, Pisa, Italy"
+        }
+      ]
+    },
+    "Stoccoro, Andrea": {
+      "orcid": "0000-0002-6768-8466",
+      "affiliations": [
+        {
+          "name": "Department of Translational Research and of New Surgical and Medical Technologies, University of Pisa, 56100 Pisa, Italy."
+        }
+      ]
+    },
+    "Costanzo, Valeria": {
+      "orcid": "0000-0002-1667-6035",
+      "affiliations": [
+        {
+          "name": "IRCCS Stella Maris Foundation, Pisa, Italy"
+        }
+      ]
+    },
+    "Calderoni, Sara": {
+      "orcid": "0000-0002-6250-5739",
+      "affiliations": [
+        {
+          "name": "IRCCS Stella Maris Foundation, Pisa, Italy"
+        }
+      ]
+    },
+    "Carmassi, Claudia": {
+      "orcid": "0000-0002-3662-8073",
+      "affiliations": [
+        {
+          "name": "Department of Clinical and Experimental Medicine, University of Pisa, via Roma 67, 56126 Pisa, Italy"
+        }
+      ]
+    },
+    "Baroncelli, Laura": {
+      "orcid": "0000-0001-6739-2860",
+      "affiliations": [
+        {
+          "name": "Institute of Neuroscience, National Research Council, Via Moruzzi, 1 56124 Pisa, Italy"
+        }
+      ]
+    },
+    "Battini, Roberta": {
+      "orcid": "0000-0002-6306-7224",
+      "affiliations": [
+        {
+          "name": "IRCCS Stella Maris Foundation, Pisa, Italy"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.7558642",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000983",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000983",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3390/brainsci13060951",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "A potential biomarker of brain activity in ASD: a pilot fNIRS study in female preschoolers",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "16.86 MB (51 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset from a pilot study of brain activity in female preschoolers, investigating a potential biomarker for autism spectrum disorder (ASD). The data are BIDS-formatted and were originally deposited on Zenodo. The study was approved by the Regional Pediatrics Ethics Board in Florence, Italy.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Autism Spectrum Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
+    },
+    {
+      "term": "biomarker"
+    },
+    {
+      "term": "preschool children"
+    },
+    {
+      "term": "female"
+    }
+  ],
+  "source_hash": "73efdd467b95ea82a0df5d63a4d73a23685a1ad222add52690ade08aa481f62a"
+}
