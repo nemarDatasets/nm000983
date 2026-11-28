@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "A potential biomarker of brain activity in ASD: a pilot fNIRS study in female preschoolers",
+  "description": "This derivative dataset provides block-averaged haemodynamic responses (HbO, HbR and HbT concentration changes) measured with functional near-infrared spectroscopy (fNIRS) in 25 female preschoolers, as part of a pilot study on a potential brain-activity biomarker for autism spectrum disorder. Each SNIRF file holds one child's averaged response to one stimulus condition, converted from the original authors' Homer HRF text export. The raw continuous recordings are not included.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Mazziotti, Raffaele": {
       "orcid": "0000-0001-5344-5079",
@@ -83,6 +87,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "autism spectrum disorder"
+    },
+    {
+      "term": "preschool children"
+    },
+    {
+      "term": "haemodynamic response"
+    },
+    {
+      "term": "biomarker"
+    },
+    {
+      "term": "Autism Spectrum Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.7558642",
@@ -105,14 +131,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "A potential biomarker of brain activity in ASD: a pilot fNIRS study in female preschoolers",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "16.86 MB (51 files)"
   ],
@@ -122,25 +145,6 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset from a pilot study of brain activity in female preschoolers, investigating a potential biomarker for autism spectrum disorder (ASD). The data are BIDS-formatted and were originally deposited on Zenodo. The study was approved by the Regional Pediatrics Ethics Board in Florence, Italy.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Autism Spectrum Disorder",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
-    },
-    {
-      "term": "biomarker"
-    },
-    {
-      "term": "preschool children"
-    },
-    {
-      "term": "female"
-    }
-  ],
-  "source_hash": "73efdd467b95ea82a0df5d63a4d73a23685a1ad222add52690ade08aa481f62a"
+  "methods_description": "Block-averaged haemodynamic responses (22.02 s windows sampled at 10.2041 Hz) were exported by the original authors from Homer as HRF text files. They were converted to SNIRF with BIDS sidecars, with no additional filtering, averaging, baseline correction or rescaling.",
+  "source_hash": "c6e8113f31b5f01137a19206f90592629321fe332f77f8434ddf36746e61e5a7"
 }
