@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A potential biomarker of brain activity in ASD: a pilot fNIRS study in female preschoolers",
-  "description": "This derivative dataset contains block-averaged haemodynamic responses from a pilot fNIRS study of female preschoolers with autism spectrum disorder, aimed at identifying a potential biomarker of brain activity. Each file holds one child's averaged HbO, HbR and HbT concentration changes per source-detector channel for one stimulus condition. The data are converted from the authors' Homer HRF text export to SNIRF with BIDS sidecars, without further processing.",
-  "methods_description": "Block-averaged haemodynamic responses (22.02 s windows sampled at 10.2041 Hz) were exported by the original authors from Homer as HRF text files. They were converted to SNIRF (processed data type 99999) with BIDS sidecars, with no filtering, averaging, baseline correction or rescaling.",
+  "description": "This derivative dataset provides block-averaged haemodynamic responses (HbO, HbR and HbT concentration changes) measured with functional near-infrared spectroscopy (fNIRS) in female preschoolers, as part of a pilot study on a potential brain-activity biomarker for autism spectrum disorder. It contains 50 SNIRF files from 25 participants, each holding one averaged response of about 22 s for a single stimulus condition. The authors' processed Homer exports were converted to SNIRF with BIDS sidecars, without further filtering, averaging or rescaling.",
+  "methods_description": "The source Homer HRF text exports of block-averaged responses (22.02 s, 10.2041 Hz) were converted to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling was applied. Raw continuous recordings are not included.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -98,16 +98,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
     },
     {
-      "term": "preschoolers"
-    },
-    {
-      "term": "haemodynamic response"
+      "term": "preschool children"
     },
     {
       "term": "biomarker"
     },
     {
-      "term": "SNIRF"
+      "term": "haemodynamic response"
+    },
+    {
+      "term": "visual evoked responses"
     }
   ],
   "related_identifiers": [
@@ -138,13 +138,14 @@
     "nirs"
   ],
   "sizes": [
-    "16.86 MB (51 files)"
+    "29.73 MB (101 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "ec1eb1aa0605849c438d5db4cea2c6e70ef8e0086df4c8822ff50e8955e07e50"
+  "source_hash": "35d2d093b2729696aca23cca6508f7eb5bc01432679db433857526852ee161cf"
 }
